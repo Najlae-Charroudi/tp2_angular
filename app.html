@@ -1,0 +1,8 @@
+<app-liste-contacts
+ [contacts]="mesContacts"
+ (contactSupprime)="supprimerContact($event)">
+</app-liste-contacts>
+<header>
+ <h1>🔍 Gestionnaire de Contacts</h1>
+ <span>{{ messageStatut }}</span>
+</header>
